@@ -149,8 +149,8 @@ ul{list-style:none}
    HERO
    ========================================================= */
 .hero{height:320vh;background:#000}
-.hero-aurora{position:absolute;inset:-20%;filter:blur(90px);opacity:.75;pointer-events:none}
-.hero-aurora i{position:absolute;border-radius:50%;mix-blend-mode:screen}
+.hero-aurora{position:absolute;inset:-20%;opacity:.75;pointer-events:none}
+.hero-aurora i{position:absolute;border-radius:50%;filter:blur(60px);will-change:transform}
 .hero-aurora i:nth-child(1){width:46vw;height:46vw;left:22%;top:26%;background:radial-gradient(circle,rgba(224,48,58,.55),transparent 65%);animation:drift1 14s ease-in-out infinite alternate}
 .hero-aurora i:nth-child(2){width:36vw;height:36vw;left:50%;top:20%;background:radial-gradient(circle,rgba(47,191,106,.38),transparent 65%);animation:drift2 17s ease-in-out infinite alternate}
 .hero-aurora i:nth-child(3){width:40vw;height:40vw;left:34%;top:46%;background:radial-gradient(circle,rgba(164,22,26,.5),transparent 65%);animation:drift3 12s ease-in-out infinite alternate}
@@ -185,6 +185,8 @@ ul{list-style:none}
 .pvlogo{display:block}
 .pvlogo .lg-sheen{mix-blend-mode:overlay}
 .pvlogo.wait{opacity:0}
+.hero-logo.off{visibility:hidden}
+.hero-logo.off *,.hero-aurora.off i{animation-play-state:paused!important}
 .pvlogo.play .lg-grass{transform-box:fill-box;transform-origin:30% 100%;animation:grow .9s cubic-bezier(.2,.9,.3,1.25) 1.0s both}
 .pvlogo.play .lg-grass image{transform-box:fill-box;transform-origin:30% 100%;animation:sway 3.6s ease-in-out 1.9s infinite alternate}
 @keyframes grow{from{transform:scaleY(0) rotate(-12deg);opacity:0}to{transform:scaleY(1) rotate(0);opacity:1}}
@@ -543,3 +545,10 @@ ul{list-style:none}
 .rv-grid{columns:3 300px;column-gap:20px}
 .rv-grid .rv{margin-bottom:20px;transition:transform .5s var(--ease),box-shadow .5s var(--ease),opacity .4s}
 .rv-grid .rv.hide{display:none}
+
+/* phones: same look, lighter work so the opening stays smooth */
+@media (max-width:700px){
+  .hero-aurora i:nth-child(2){display:none}
+  .hero-aurora i{animation-duration:24s!important}
+  .chips li{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(255,255,255,.18)}
+}

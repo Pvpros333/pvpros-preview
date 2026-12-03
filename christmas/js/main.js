@@ -59,7 +59,7 @@
     Promise.all(Object.keys(L).map(n => new Promise(res => {
       const im = new Image(); im.onload = im.onerror = res; im.src = LOGO_DIR + n + '.webp';
     }))).then(go);
-    setTimeout(go, 2500);
+    setTimeout(go, 1500);
   }
 
   /* ---------------------------------------------------------
@@ -72,7 +72,7 @@
   let flash = 0, running = false;
 
   function size() {
-    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    DPR = Math.min(window.devicePixelRatio || 1, innerWidth < 700 ? 1.5 : 2);
     W = innerWidth; H = innerHeight;
     cv.width = W * DPR; cv.height = H * DPR;
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
@@ -242,6 +242,8 @@
       const lp = ease(seg(p, 0, .45));
       this.logo.style.transform = `translate(-50%, calc(-50% - ${lp * 20}vh)) scale(${1 - lp * .55})`;
       this.logo.style.opacity = 1 - seg(p, .2, .42);
+      this.logo.classList.toggle('off', p > .43);
+      this.aurora.classList.toggle('off', p > .56);
       const m = ease(seg(p, .1, .62));
       const iv = (1 - m);
       this.media.style.opacity = seg(p, .06, .2);

@@ -23,11 +23,21 @@
 <!--/@seo-->
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/img/logo.jpg">
+<link rel="preload" as="image" href="assets/img/logo/p.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/v.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/roof.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/chim.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/win.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/grass.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/wave.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/pros.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/logo/tag.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@800;900&family=Exo+2:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=mwx43gdt">
-<link rel="stylesheet" href="css/drip.css?v=mwx43gdt">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@800;900&family=Exo+2:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@800;900&family=Exo+2:wght@600;700&display=swap"></noscript>
+<link rel="stylesheet" href="css/style.css?v=mx71bt9n">
+<link rel="stylesheet" href="css/drip.css?v=mx71bt9n">
 </head>
 <body>
 
@@ -73,7 +83,7 @@
     <div class="hero-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 
     <div class="hero-media">
-      <img src="assets/img/hero.jpg" alt="A freeform in-ground pool with paver patio and natural stone waterfall" fetchpriority="high">
+      <img src="assets/img/hero.jpg" srcset="assets/img/hero-1200.jpg 1200w, assets/img/hero.jpg 1920w" sizes="100vw" alt="A freeform in-ground pool with paver patio and natural stone waterfall" fetchpriority="low" decoding="async">
       <div class="hero-shade"></div>
     </div>
 
@@ -678,7 +688,7 @@
 </footer>
 <!--/@footer-->
 
-<script src="js/main.js?v=mwx43gdt"></script>
-<script src="js/drip.js?v=mwx43gdt"></script>
+<script src="js/main.js?v=mx71bt9n"></script>
+<script src="js/drip.js?v=mx71bt9n"></script>
 </body>
 </html>
