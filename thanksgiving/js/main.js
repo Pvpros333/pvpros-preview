@@ -52,10 +52,21 @@
     el.outerHTML = logoSVG(el.dataset.logo);
   });
   const heroSVG = document.querySelector('#tilt .pvlogo');
+  const tiltBox = document.getElementById('tilt');
+  // Phones: the glow and shine are pre-rendered images (build/logo_fx.py) instead of an
+  // animated drop-shadow + SVG mask filter, which made the phone redraw the logo every frame.
+  if (heroSVG && matchMedia('(max-width:700px)').matches) {
+    const im = n => `<img src="${LOGO_DIR}${n}.webp" alt="" decoding="async">`;
+    heroSVG.insertAdjacentHTML('beforebegin', `<div class="lg-glowbox" aria-hidden="true">${im('glow-a')}${im('glow-b')}</div>`);
+    const m = `url(${LOGO_DIR}mask.webp)`;
+    heroSVG.insertAdjacentHTML('afterend', `<div class="lg-shine" aria-hidden="true" style="-webkit-mask-image:${m};mask-image:${m}"><i></i></div>`);
+    tiltBox.classList.add('fx');
+    if (reduce) tiltBox.classList.add('lit');
+  }
   if (heroSVG && !reduce) {
     // Hold the hero logo hidden until every layer has loaded, then play the build-in.
     heroSVG.classList.add('wait');
-    const go = () => { heroSVG.classList.remove('wait'); heroSVG.classList.add('play'); };
+    const go = () => { heroSVG.classList.remove('wait'); heroSVG.classList.add('play'); tiltBox.classList.add('lit'); };
     Promise.all(Object.keys(L).map(n => new Promise(res => {
       const im = new Image(); im.onload = im.onerror = res; im.src = LOGO_DIR + n + '.webp';
     }))).then(go);
@@ -279,7 +290,10 @@
     update(p) {
       const s = seg(p, .15, .45);
       this.bg.style.transform = `scale(${1.35 - .35 * seg(p, 0, 1)})`;
-      this.bg.style.filter = `brightness(${.28 + .55 * seg(p, .3, .6)}) blur(${(1 - seg(p, .26, .42)) * 10}px)`;
+      const bright = .28 + .55 * seg(p, .3, .6);
+      // Phones: fade over the black section instead of re-blurring a full-screen photo every frame.
+      if (innerWidth < 700) this.bg.style.opacity = bright;
+      else this.bg.style.filter = `brightness(${bright}) blur(${(1 - seg(p, .26, .42)) * 10}px)`;
       this.title.style.transform = `translate(-50%,-50%) scale(${1 + ease(s) * 3.2})`;
       this.title.style.opacity = 1 - seg(p, .28, .44);
       this.water.style.opacity = seg(p, .28, .36) * (1 - seg(p, .45, .65));

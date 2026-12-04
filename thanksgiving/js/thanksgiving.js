@@ -1,5 +1,5 @@
 /* =========================================================
-   PV Pros NY — Thanksgiving edition: falling leaves + greeting bar
+   PV Pros NY â€” Thanksgiving edition: falling leaves + greeting bar
    Leaves drift and tumble; scrolling blows them like a gust of wind.
    ========================================================= */
 (() => {
@@ -36,7 +36,7 @@
   const ctx = cv.getContext('2d');
   let W = 0, H = 0, dpr = 1;
   const resize = () => {
-    dpr = Math.min(devicePixelRatio || 1, 2);
+    dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.25 : 2);
     W = innerWidth; H = innerHeight;
     cv.width = W * dpr; cv.height = H * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);

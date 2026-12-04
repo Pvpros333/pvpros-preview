@@ -35,6 +35,9 @@
 
 @media (prefers-reduced-motion:reduce){.tg-bar{animation:none}}
 
+/* phones: the banner is nearly opaque already; skip the costly backdrop blur over animated content */
+@media (max-width:700px){.tg-bar{-webkit-backdrop-filter:none;backdrop-filter:none}}
+
 /* =========================================================
    PV Pros NY — Christmas edition (loaded only in /holiday-christmas/)
    The regular colors are recolored automatically by build/holiday.js;

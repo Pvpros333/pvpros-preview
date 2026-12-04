@@ -1,5 +1,5 @@
 /* =========================================================
-   PV Pros NY — Christmas edition
+   PV Pros NY â€” Christmas edition
    - greeting bar with a "days to Christmas" count
    - twinkling string lights hung under the nav
    - snowfall (scrolling = wind, the mouse nudges flakes, a tap throws sparkles)
@@ -42,7 +42,7 @@
     const c = countdown();
     if (days) {
       const d = Math.ceil(c.ms / 864e5);
-      days.textContent = c.today ? '' : d <= 1 ? `· ${c.what} is tomorrow!` : `· ${d} days to ${c.what}`;
+      days.textContent = c.today ? '' : d <= 1 ? `Â· ${c.what} is tomorrow!` : `Â· ${d} days to ${c.what}`;
     }
   }
 
@@ -108,7 +108,7 @@
   const ctx = cv.getContext('2d');
   let W = 0, H = 0, dpr = 1;
   const resize = () => {
-    dpr = Math.min(devicePixelRatio || 1, 2);
+    dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.25 : 2);
     W = innerWidth; H = innerHeight;
     cv.width = W * dpr; cv.height = H * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -232,7 +232,7 @@
     let rot = 0, p = reduce ? 1 : 0, starOn = false, visible = false, raf = 0, time = 0;
 
     const size = () => {
-      dpr = Math.min(devicePixelRatio || 1, 2);
+      dpr = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1.25 : 2);
       const r = cv.getBoundingClientRect();
       w = r.width; h = r.height;
       cv.width = w * dpr; cv.height = h * dpr;

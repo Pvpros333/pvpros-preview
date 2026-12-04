@@ -552,3 +552,22 @@ ul{list-style:none}
   .hero-aurora i{animation-duration:24s!important}
   .chips li{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(255,255,255,.18)}
 }
+
+/* Phones: pre-rendered logo glow + shine (see build/logo_fx.py), dive fade without blur, solid nav */
+.lg-glowbox,.lg-shine{display:none}
+@media (max-width:700px){
+  .tilt.fx{position:relative}
+  .tilt.fx svg{position:relative;filter:none;animation:none}
+  .tilt.fx .lg-sheen{display:none}
+  .lg-glowbox{display:block;position:absolute;left:-37.14%;top:-48.89%;width:174.29%;height:197.78%;pointer-events:none;opacity:0}
+  .lg-glowbox img{position:absolute;inset:0;width:100%;height:100%}
+  .lg-glowbox img+img{opacity:0}
+  .tilt.lit .lg-glowbox{animation:fadeIn 1.2s ease 1.2s forwards}
+  .tilt.lit .lg-glowbox img+img{animation:fadeIn 4s ease-in-out 2.4s infinite alternate}
+  .lg-shine{display:block;position:absolute;inset:0;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;mix-blend-mode:overlay;pointer-events:none}
+  .lg-shine i{position:absolute;left:-12.02%;top:-3.4%;width:27.13%;height:108.84%;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75),rgba(255,255,255,0));transform-origin:0 0;transform:translateX(-47.62%) skewX(-22deg);will-change:transform}
+  .tilt.lit .lg-shine i{animation:sheenM 5.5s ease-in-out 2.6s infinite}
+  @keyframes sheenM{0%{transform:translateX(-47.62%) skewX(-22deg)}45%,100%{transform:translateX(619.05%) skewX(-22deg)}}
+  .dive-bg{will-change:transform,opacity}
+  .nav{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(0,0,0,.86)}
+}
