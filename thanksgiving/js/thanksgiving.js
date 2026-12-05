@@ -1,5 +1,5 @@
 /* =========================================================
-   PV Pros NY â€” Thanksgiving edition: falling leaves + greeting bar
+   PV Pros NY — Thanksgiving edition: falling leaves + greeting bar
    Leaves drift and tumble; scrolling blows them like a gust of wind.
    ========================================================= */
 (() => {

@@ -1,0 +1,13 @@
+# Written by build/build.js. Do not edit by hand.
+# one address for the site: www -> pvprosny.com
+https://www.pvprosny.com/*  https://pvprosny.com/:splat  301!
+http://www.pvprosny.com/*   https://pvprosny.com/:splat  301!
+# old town-by-town landing pages
+/sap/basement-refinishing-contractors/*  /basement-finishing/  301
+/sap/kitchen-and-bath-contractors/*      /interior-remodeling-services/  301
+/sap/*                                   /serving-area/  301
+# old one-off pages
+/request-call-back-form  /contact/  301
+/blog                    /  301
+/blog/*                  /  301
+/looking-to-refinish-your-basement-why-you-should-hire-professional-basement-refinishing-contractors  /basement-finishing/  301

@@ -1,5 +1,5 @@
 /* =========================================================
-   PV Pros NY â€” Christmas edition
+   PV Pros NY — Christmas edition
    - greeting bar with a "days to Christmas" count
    - twinkling string lights hung under the nav
    - snowfall (scrolling = wind, the mouse nudges flakes, a tap throws sparkles)
@@ -42,7 +42,7 @@
     const c = countdown();
     if (days) {
       const d = Math.ceil(c.ms / 864e5);
-      days.textContent = c.today ? '' : d <= 1 ? `Â· ${c.what} is tomorrow!` : `Â· ${d} days to ${c.what}`;
+      days.textContent = c.today ? '' : d <= 1 ? `· ${c.what} is tomorrow!` : `· ${d} days to ${c.what}`;
     }
   }
 
