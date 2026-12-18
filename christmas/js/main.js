@@ -617,4 +617,11 @@
     play();
   }
 
+  // Jobber request form: it posts its height (e.g. "1830px") so the frame fits without a scrollbar
+  const req = document.querySelector('.req-frame');
+  if (req) addEventListener('message', e => {
+    if (e.origin !== 'https://clienthub.getjobber.com' || e.source !== req.contentWindow) return;
+    if (typeof e.data === 'string' && /^\d{3,5}px$/.test(e.data)) req.style.height = e.data;
+  });
+
 })();

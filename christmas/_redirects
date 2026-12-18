@@ -1,7 +1,7 @@
 # Written by build/build.js. Do not edit by hand.
-# one address for the site: www -> pvprosny.com
-https://www.pvprosny.com/*  https://pvprosny.com/:splat  301!
-http://www.pvprosny.com/*   https://pvprosny.com/:splat  301!
+# one address for the site: www -> precisevisionpros.com
+https://www.precisevisionpros.com/*  https://precisevisionpros.com/:splat  301!
+http://www.precisevisionpros.com/*   https://precisevisionpros.com/:splat  301!
 # old town-by-town landing pages
 /sap/basement-refinishing-contractors/*  /basement-finishing/  301
 /sap/kitchen-and-bath-contractors/*      /interior-remodeling-services/  301

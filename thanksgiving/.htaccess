@@ -1,0 +1,55 @@
+# Written by build/build.js. Do not edit by hand.
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+ErrorDocument 403 /404.html
+AddDefaultCharset utf-8
+AddType image/webp .webp
+AddType text/markdown .md
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# the old domain (once it points here) -> the same page on the new one
+RewriteCond %{HTTP_HOST} ^(www\.)?pvprosny\.com$ [NC]
+RewriteRule ^ https://precisevisionpros.com%{REQUEST_URI} [L,R=301]
+# one secure address: https://precisevisionpros.com
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# never serve hidden files, build files or backups
+RewriteRule (^|/)\.(?!well-known/) - [F]
+RewriteRule \.(bak|old|orig|sql|sh|py|bat|log|ini|env|zip)$ - [F,NC]
+# old hibu addresses -> closest new page
+RewriteRule ^sap/basement-refinishing-contractors(/.*)?$ /basement-finishing/ [L,R=301,NC]
+RewriteRule ^sap/kitchen-and-bath-contractors(/.*)?$ /interior-remodeling-services/ [L,R=301,NC]
+RewriteRule ^sap(/.*)?$ /serving-area/ [L,R=301,NC]
+RewriteRule ^request-call-back-form/?$ /contact/ [L,R=301,NC]
+RewriteRule ^blog(/.*)?$ / [L,R=301,NC]
+RewriteRule ^looking-to-refinish-your-basement-why-you-should-hire-professional-basement-refinishing-contractors/?$ /basement-finishing/ [L,R=301,NC]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-hashes' 'sha256-1jAmyYXcRq6zFldLe/GCgIDJBiOONdXjTLgEFMDnDSM=' 'sha256-XE+UpSfeuLB/IprUXUrcj2W6FoXL5OT5uwqWMpx1DjY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; frame-src https://www.google.com https://maps.google.com https://clienthub.getjobber.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "DENY"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+Header always set Cross-Origin-Opener-Policy "same-origin"
+Header always unset X-Powered-By
+<FilesMatch "\.(webp|jpe?g|png|gif|svg|ico|mp4|webm|woff2?)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.(css|js)$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain text/markdown application/javascript application/json image/svg+xml application/xml
+</IfModule>
