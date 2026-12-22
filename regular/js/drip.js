@@ -26,72 +26,71 @@
   }[holiday];
 
   // ---------- the drawing (colors live here, not in CSS, so holiday recoloring never turns him orange) ----------
-  const INK = '#0a2a5e';
+  const INK = '#0b0b10';   // Drip's official look: build/brand/lil-drip-official.png (black outlines)
   const SVG = id => `
 <svg class="drip-svg" viewBox="0 0 400 500" aria-hidden="true" focusable="false">
   <defs>
     <radialGradient id="${id}b" cx="34%" cy="30%" r="80%">
-      <stop offset="0" stop-color="#6f86ee"/><stop offset=".5" stop-color="#4459d6"/><stop offset="1" stop-color="#2b37a6"/>
+      <stop offset="0" stop-color="#7fd8ff"/><stop offset=".45" stop-color="#10b0fb"/><stop offset="1" stop-color="#0089d2"/>
     </radialGradient>
     <linearGradient id="${id}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e3e7ef"/></linearGradient>
-    <linearGradient id="${id}t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd25a"/><stop offset="1" stop-color="#e8a52c"/></linearGradient>
+    <linearGradient id="${id}t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd03a"/><stop offset="1" stop-color="#f6a21e"/></linearGradient>
+    <linearGradient id="${id}i" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#030408"/><stop offset=".55" stop-color="#062a55"/><stop offset="1" stop-color="#1e94d2"/></linearGradient>
   </defs>
   <ellipse class="d-shadow" cx="200" cy="488" rx="124" ry="12" fill="#000" opacity=".28"/>
   <!-- legs + work boots, like the big inflatable -->
   <g class="d-legs" stroke="${INK}" stroke-width="4" stroke-linejoin="round">
-    <rect x="140" y="376" width="40" height="64" rx="16" fill="#2c2f37"/>
-    <rect x="220" y="376" width="40" height="64" rx="16" fill="#2c2f37"/>
-    <path d="M132 470c-2-18 4-36 10-46h36c6 10 12 28 10 46z" fill="#c9892f"/>
-    <path d="M212 470c-2-18 4-36 10-46h36c6 10 12 28 10 46z" fill="#c9892f"/>
+    <rect x="140" y="376" width="40" height="64" rx="16" fill="#141519"/>
+    <rect x="220" y="376" width="40" height="64" rx="16" fill="#141519"/>
+    <path d="M132 470c-2-18 4-36 10-46h36c6 10 12 28 10 46z" fill="#eaa82a"/>
+    <path d="M212 470c-2-18 4-36 10-46h36c6 10 12 28 10 46z" fill="#eaa82a"/>
     <path d="M108 480c0-22 22-36 52-36s52 14 52 36z" fill="url(#${id}t)"/>
     <path d="M188 480c0-22 22-36 52-36s52 14 52 36z" fill="url(#${id}t)"/>
-    <rect x="104" y="476" width="112" height="11" rx="5.5" fill="#7a3f1a"/>
-    <rect x="184" y="476" width="112" height="11" rx="5.5" fill="#7a3f1a"/>
-    <path d="M151 428l18 12M169 428l-18 12M231 428l18 12M249 428l-18 12" stroke="#6b3a12" stroke-width="3" stroke-linecap="round"/>
+    <rect x="104" y="476" width="112" height="11" rx="5.5" fill="#d88a14"/>
+    <rect x="184" y="476" width="112" height="11" rx="5.5" fill="#d88a14"/>
+    <path d="M151 428l18 12M169 428l-18 12M231 428l18 12M249 428l-18 12" stroke="#5f1009" stroke-width="3" stroke-linecap="round"/>
   </g>
   <g class="d-bob">
     <g class="d-lean">
       <!-- waving arm (right side of the picture) -->
       <g class="d-arm d-arm-l">
         <path d="M326 290c18 16 28 38 30 64" fill="none" stroke="${INK}" stroke-width="30" stroke-linecap="round"/>
-        <path d="M326 290c18 16 28 38 30 64" fill="none" stroke="#2c2f37" stroke-width="21" stroke-linecap="round"/>
+        <path d="M326 290c18 16 28 38 30 64" fill="none" stroke="#141519" stroke-width="21" stroke-linecap="round"/>
         <g class="d-glove" transform="translate(358 366)">
-          <ellipse rx="25" ry="23" fill="url(#${id}g)" stroke="#59627a" stroke-width="4"/>
+          <ellipse rx="25" ry="23" fill="url(#${id}g)" stroke="#1a1a1f" stroke-width="4"/>
           <path d="M-12 -4v14M0 -7v16M12 -4v14" stroke="#b9c1cf" stroke-width="3" stroke-linecap="round"/>
-          <path d="M-22 -12c4-6 10-9 16-9" stroke="#59627a" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M-22 -12c4-6 10-9 16-9" stroke="#1a1a1f" stroke-width="4" fill="none" stroke-linecap="round"/>
         </g>
       </g>
       <path class="d-body" d="M214 20C236 78 342 160 342 272c0 80-62 128-142 128S58 352 58 272C58 168 176 92 214 20z"
-            fill="url(#${id}b)" stroke="#1b2366" stroke-width="5" stroke-linejoin="round"/>
+            fill="url(#${id}b)" stroke="#0b0b10" stroke-width="6" stroke-linejoin="round"/>
       <!-- shine, like the inflatable -->
       <path d="M262 92c22 16 38 38 48 64" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="12" stroke-linecap="round"/>
       <circle cx="318" cy="180" r="6.5" fill="#fff" fill-opacity=".85"/>
-      <g class="d-brows" fill="none" stroke="#1b1f45" stroke-width="8" stroke-linecap="round">
+      <g class="d-brows" fill="none" stroke="#0b0b10" stroke-width="9" stroke-linecap="round">
         <path d="M128 192c18-14 38-16 56-8"/><path d="M216 184c20-10 40-8 56 6"/>
       </g>
       <g class="d-eyes">
         <g class="d-eye" transform="translate(158 238)">
-          <ellipse rx="30" ry="36" fill="#fff" stroke="#1b1f45" stroke-width="4"/>
+          <ellipse rx="30" ry="36" fill="#fff" stroke="#0b0b10" stroke-width="6"/>
           <g class="d-pupil">
-            <ellipse cy="4" rx="20" ry="24" fill="#2a3488"/><ellipse cy="5" rx="15" ry="19" fill="#121433"/>
+            <ellipse cy="4" rx="21" ry="25" fill="url(#${id}i)"/><ellipse cy="2" rx="12" ry="15" fill="#020306"/>
             <circle cx="-6" cy="-5" r="6.5" fill="#fff"/><circle cx="7" cy="12" r="2.8" fill="#fff"/>
           </g>
         </g>
         <g class="d-eye" transform="translate(244 234)">
-          <ellipse rx="31" ry="37" fill="#fff" stroke="#1b1f45" stroke-width="4"/>
+          <ellipse rx="31" ry="37" fill="#fff" stroke="#0b0b10" stroke-width="6"/>
           <g class="d-pupil">
-            <ellipse cy="4" rx="20" ry="24" fill="#2a3488"/><ellipse cy="5" rx="15" ry="19" fill="#121433"/>
+            <ellipse cy="4" rx="21" ry="25" fill="url(#${id}i)"/><ellipse cy="2" rx="12" ry="15" fill="#020306"/>
             <circle cx="-6" cy="-5" r="6.5" fill="#fff"/><circle cx="7" cy="12" r="2.8" fill="#fff"/>
           </g>
         </g>
       </g>
       <g class="d-mouth">
-        <path d="M116 292c44 20 128 20 174-6-6 50-42 78-86 78s-80-28-88-72z" fill="#14141c" stroke="#1b1f45" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M158 346c14-16 76-18 94-2-12 12-30 20-48 20s-34-6-46-18z" fill="#e2435a"/>
-        <path d="M106 284c4 8 10 11 16 10M300 278c-4 9-10 12-16 11" fill="none" stroke="#14141c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M116 292c44 20 128 20 174-6-6 50-42 78-86 78s-80-28-88-72z" fill="#070709" stroke="#0b0b10" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M158 346c14-16 76-18 94-2-12 12-30 20-48 20s-34-6-46-18z" fill="#f9827c"/>
+        <path d="M106 284c4 8 10 11 16 10M300 278c-4 9-10 12-16 11" fill="none" stroke="#0b0b10" stroke-width="5" stroke-linecap="round"/>
       </g>
-      <ellipse class="d-cheek" cx="110" cy="300" rx="15" ry="8" fill="#ff8fb0" opacity=".3"/>
-      <ellipse class="d-cheek" cx="298" cy="294" rx="15" ry="8" fill="#ff8fb0" opacity=".3"/>
 
       <!-- holiday hats (shown only in the holiday editions) -->
       <g class="d-hat d-hat-tg" transform="rotate(10 214 70)">
@@ -109,15 +108,15 @@
       <!-- thumbs-up arm (left side of the picture, same hand as the inflatable) -->
       <g class="d-arm d-arm-r">
         <path class="d-sleeve" d="M74 290c-18 16-28 38-30 64" fill="none" stroke="${INK}" stroke-width="30" stroke-linecap="round"/>
-        <path class="d-sleeve" d="M74 290c-18 16-28 38-30 64" fill="none" stroke="#2c2f37" stroke-width="21" stroke-linecap="round"/>
+        <path class="d-sleeve" d="M74 290c-18 16-28 38-30 64" fill="none" stroke="#141519" stroke-width="21" stroke-linecap="round"/>
         <g class="d-hand-open" transform="translate(42 366)">
-          <ellipse rx="25" ry="23" fill="url(#${id}g)" stroke="#59627a" stroke-width="4"/>
+          <ellipse rx="25" ry="23" fill="url(#${id}g)" stroke="#1a1a1f" stroke-width="4"/>
           <path d="M-12 -4v14M0 -7v16M12 -4v14" stroke="#b9c1cf" stroke-width="3" stroke-linecap="round"/>
-          <path d="M22 -12c-4-6-10-9-16-9" stroke="#59627a" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M22 -12c-4-6-10-9-16-9" stroke="#1a1a1f" stroke-width="4" fill="none" stroke-linecap="round"/>
         </g>
         <g transform="translate(42 364)"><g class="d-thumb-turn"><g class="d-hand-thumb">
-          <rect x="-27" y="-14" width="54" height="42" rx="18" fill="url(#${id}g)" stroke="#59627a" stroke-width="4"/>
-          <rect x="-11" y="-52" width="22" height="46" rx="11" fill="#fff" stroke="#59627a" stroke-width="4"/>
+          <rect x="-27" y="-14" width="54" height="42" rx="18" fill="url(#${id}g)" stroke="#1a1a1f" stroke-width="4"/>
+          <rect x="-11" y="-52" width="22" height="46" rx="11" fill="#fff" stroke="#1a1a1f" stroke-width="4"/>
           <path d="M-20 2h34M-20 14h34" stroke="#b9c1cf" stroke-width="3" stroke-linecap="round"/>
         </g></g></g>
       </g>
