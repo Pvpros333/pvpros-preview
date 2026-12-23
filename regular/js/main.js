@@ -311,7 +311,7 @@
     el: $('#outdoor'), dist: 0,
     measure() {
       this.dist = Math.max(0, track.scrollWidth - innerWidth);
-      this.el.style.height = (this.dist + innerHeight * 1.25) + 'px';
+      this.el.style.height = (this.dist * .55 + innerHeight * 1.15) + 'px';
     },
     update(p) { track.style.transform = `translateX(${-ease(seg(p, .05, .95)) * this.dist}px)`; }
   } : null;

@@ -148,7 +148,7 @@ ul{list-style:none}
 /* =========================================================
    HERO
    ========================================================= */
-.hero{height:320vh;background:#000}
+.hero{height:190vh;background:#000}
 .hero-aurora{position:absolute;inset:-20%;opacity:.75;pointer-events:none}
 .hero-aurora i{position:absolute;border-radius:50%;filter:blur(60px);will-change:transform}
 .hero-aurora i:nth-child(1){width:46vw;height:46vw;left:22%;top:26%;background:radial-gradient(circle,rgba(239,138,43,.55),transparent 65%);animation:drift1 14s ease-in-out infinite alternate}
@@ -220,13 +220,13 @@ ul{list-style:none}
 /* =========================================================
    WORD REVEAL
    ========================================================= */
-.intro{height:260vh}
+.intro{height:145vh}
 .words{max-width:1080px;padding:0 var(--gutter);font-size:clamp(34px,5.6vw,76px);line-height:1.08;font-weight:800;letter-spacing:-.035em;text-align:center}
 .words span{opacity:.12;transition:opacity .25s linear,color .25s}
 .words span.on{opacity:1}
 .words span.hl.on{background:linear-gradient(90deg,var(--blue),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
 
-.story{padding:40px 0 140px}
+.story{padding:30px 0 100px}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
 .story-text p{font-size:clamp(17px,1.5vw,21px);color:var(--ink-2);margin-bottom:22px;line-height:1.55}
 .story-text strong{color:var(--ink)}
@@ -235,7 +235,7 @@ ul{list-style:none}
 /* =========================================================
    DIVE
    ========================================================= */
-.dive{height:300vh;background:#000}
+.dive{height:180vh;background:#000}
 .dive-bg{position:absolute;inset:0;will-change:transform,filter}
 .dive-bg img{width:100%;height:100%;object-fit:cover}
 .dive-water{position:absolute;left:-10%;right:-10%;bottom:-2px;height:28vh;opacity:.0;
@@ -251,7 +251,7 @@ ul{list-style:none}
 /* =========================================================
    BENTO
    ========================================================= */
-.why{padding:140px 0}
+.why{padding:100px 0}
 .why .h-xl{margin-bottom:56px}
 .bento{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(240px,auto);gap:20px}
 .tile{position:relative;border-radius:28px;padding:34px;overflow:hidden;background:#fff;display:flex;flex-direction:column;justify-content:flex-end;
@@ -303,7 +303,7 @@ ul{list-style:none}
 /* =========================================================
    HOUSE BUILD
    ========================================================= */
-.house{height:520vh}
+.house{height:300vh}
 .house .sticky{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(20px,4vw,60px);padding:calc(var(--nav-h) + 20px) var(--gutter) 20px;max-width:1280px;margin:0 auto}
 .house-copy .h-xl{font-size:clamp(34px,4.6vw,62px);min-height:2.1em;transition:opacity .3s}
 .house-copy .lead{margin:16px 0 22px;font-size:clamp(16px,1.35vw,19px)}
@@ -350,7 +350,7 @@ ul{list-style:none}
 /* =========================================================
    BEFORE / AFTER
    ========================================================= */
-.ba-hero{height:260vh;background:#000}
+.ba-hero{height:165vh;background:#000}
 .ba-hero .sticky{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:28px;padding:calc(var(--nav-h) + 10px) var(--gutter) 30px}
 .ba-frame{position:relative;width:min(100%,1100px);aspect-ratio:16/10;max-height:66vh;border-radius:30px;overflow:hidden;--pos:100;transform:scale(.88);will-change:transform}
 .ba-copy{text-align:center}
@@ -362,7 +362,7 @@ ul{list-style:none}
 .ba-tag{position:absolute;top:18px;font-size:13px;font-weight:700;padding:6px 14px;border-radius:980px;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff}
 .ba-tag.l{left:18px}.ba-tag.r{right:18px}
 
-.ba-grid-sec{background:#000;padding:60px 0 140px}
+.ba-grid-sec{background:#000;padding:50px 0 90px}
 .ba-grid-sec .h-lg{margin-bottom:40px}
 .ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .ba{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;--pos:50;background:#111}
@@ -371,12 +371,13 @@ ul{list-style:none}
 .ba .ba-line::after{width:36px;height:36px;font-size:14px}
 .ba:focus-within{outline:3px solid var(--blue);outline-offset:3px}
 @media (max-width:900px){.ba-grid{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.ba-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.ba-grid{grid-template-columns:1fr}
+  .ba-grid-sec .ba:nth-child(n+4){display:none}} /* phones: three here, the rest are in the gallery */
 
 /* =========================================================
    PROJECTS MARQUEE
    ========================================================= */
-.projects{background:#000;padding:40px 0 140px;overflow:hidden}
+.projects{background:#000;padding:90px 0 100px;overflow:hidden}
 .projects .h-xl{margin-bottom:48px}
 .marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marquee-track{display:flex;gap:20px;width:max-content;animation:marquee 60s linear infinite}
@@ -388,7 +389,7 @@ ul{list-style:none}
 /* =========================================================
    OFFERS
    ========================================================= */
-.offers{background:radial-gradient(80% 60% at 50% 0%,#2a1208 0%,#000 70%);padding:140px 0}
+.offers{background:radial-gradient(80% 60% at 50% 0%,#2a1208 0%,#000 70%);padding:100px 0}
 .offers .h-xl{margin-bottom:56px}
 .offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .offer{position:relative;overflow:hidden;border-radius:30px;padding:clamp(28px,4vw,48px);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
@@ -406,7 +407,7 @@ ul{list-style:none}
 /* =========================================================
    ABOUT
    ========================================================= */
-.about{padding:140px 0}
+.about{padding:100px 0}
 .about-top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:80px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-bottom:80px}
 .stat{background:#fff;border-radius:26px;padding:30px}
@@ -429,7 +430,7 @@ ul{list-style:none}
 /* =========================================================
    CONTACT / FOOTER
    ========================================================= */
-.contact{background:radial-gradient(70% 60% at 50% 100%,#6e1d1d 0%,#000 70%);padding:160px 0;overflow:hidden}
+.contact{background:radial-gradient(70% 60% at 50% 100%,#6e1d1d 0%,#000 70%);padding:120px 0;overflow:hidden}
 .contact-logo{width:min(70vw,320px);margin:0 auto 40px}
 .contact-logo svg{width:100%;height:auto;filter:drop-shadow(0 0 30px rgba(239,138,43,.55))}
 .contact .h-xxl{margin-bottom:24px}
@@ -458,7 +459,7 @@ ul{list-style:none}
 /* =========================================================
    REVIEWS
    ========================================================= */
-.rv-home{background:radial-gradient(90% 60% at 50% 0%,#2a1208 0%,#000 65%);padding:140px 0 120px;overflow:hidden;color:var(--paper)}
+.rv-home{background:radial-gradient(90% 60% at 50% 0%,#2a1208 0%,#000 65%);padding:100px 0 100px;overflow:hidden;color:var(--paper)}
 .rv-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:56px}
 .rv-score{display:flex;align-items:center;gap:22px}
 .rv-score p{color:var(--muted);font-size:15px;margin-top:8px}

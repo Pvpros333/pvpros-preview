@@ -87,7 +87,7 @@ html.xm .btn-blue::before{content:"";position:absolute;left:10%;right:10%;top:-5
   filter:drop-shadow(0 1px 1px rgba(0,0,0,.18))}
 
 /* ---------- light-the-tree scene (homepage) ---------- */
-.xm-tree-sec{position:relative;height:260vh;
+.xm-tree-sec{position:relative;height:180vh;
   background:radial-gradient(70% 50% at 30% 45%,rgba(15,74,42,.55),transparent 70%),
              radial-gradient(50% 40% at 85% 80%,rgba(164,22,26,.30),transparent 70%),#050c08}
 .xm-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;
