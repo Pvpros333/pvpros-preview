@@ -308,7 +308,7 @@ ul{list-style:none}
 .house-copy .h-xl{font-size:clamp(34px,4.6vw,62px);min-height:2.1em;transition:opacity .3s}
 .house-copy .lead{margin:16px 0 22px;font-size:clamp(16px,1.35vw,19px)}
 .room-list{display:flex;flex-direction:column;gap:6px}
-.room-list li{font-size:clamp(17px,1.6vw,22px);font-weight:700;color:#b9b9be;letter-spacing:-.02em;transition:color .4s,transform .4s var(--ease);display:flex;align-items:center;gap:12px}
+.room-list li{font-size:clamp(17px,1.6vw,22px);font-weight:700;color:#6e6e73;letter-spacing:-.02em;transition:color .4s,transform .4s var(--ease);display:flex;align-items:center;gap:12px}
 .room-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;transition:transform .4s var(--ease)}
 .room-list li.on{color:var(--ink);transform:translateX(6px)}
 .room-list li.on::before{background:var(--blue);transform:scale(1.4)}
@@ -571,3 +571,6 @@ ul{list-style:none}
   .dive-bg{will-change:transform,opacity}
   .nav{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(0,0,0,.86)}
 }
+
+/* text links stay readable on light sections */
+.light .btn-ghost,.light .inline-link,.kids-sec .eyebrow{color:var(--blue-2)}

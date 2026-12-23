@@ -149,3 +149,7 @@ html.xm .foot-base::before{content:"Merry Christmas and a happy New Year from al
   .xm-star,.xm-grad,.xm-card::after,#xmLights .glow,#xmLights .bulb{animation:none}
   #snow{display:none}
 }
+
+/* when the page title bar slides in, the lights hang from it instead of covering it */
+#xmLights{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+body:has(.subnav.show) #xmLights{transform:translateY(52px)}

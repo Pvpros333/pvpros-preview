@@ -90,3 +90,6 @@ html.xm .ct-bar{top:calc(var(--nav-h) + 40px)}
 /* light section: keep the photo label and the phone link readable in every edition */
 .ct-real .ba figcaption{color:#fff}
 .ct-real .btn-ghost,html.xm .ct-real .btn-ghost{color:#a3121f} /* keep-color */
+
+/* phones: page titles start below the contest bar */
+@media (max-width:700px){body:has(.ct-bar:not(.gone)) .phero-top{top:calc(var(--nav-h) + 104px)}}

@@ -233,3 +233,20 @@ body.inner{background:#000}
 .fin-steps a{color:var(--blue-hi);font-weight:600}
 .fin-note{margin-top:40px;font-size:13px;color:#7d8894;max-width:760px}
 @media (max-width:760px){.lender-grid,.fin-steps{grid-template-columns:1fr}}
+
+/* ---------- real jobs on service pages ---------- */
+.real-sec{background:#000;color:#fff;padding:100px 0 120px;scroll-margin-top:calc(var(--nav-h) + 30px)}
+.real-head{margin-bottom:40px}
+.real-head .lead{margin-top:18px}
+.real-head .btn-row{margin-top:18px}
+.real-head .btn-ghost{padding-left:0}
+.real-2 .ba-grid{grid-template-columns:1fr 1fr}
+.real-1{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,90px);align-items:center}
+.real-1 .real-head{margin-bottom:0}
+.real-1 .ba-grid{grid-template-columns:1fr}
+.real-1 .ba{aspect-ratio:1}
+@media (max-width:900px){.real-1{grid-template-columns:1fr}}
+@media (max-width:700px){.real-sec{padding:84px 0 90px}.real-2 .ba-grid,.real-3 .ba-grid{grid-template-columns:1fr}}
+.subnav-link{color:var(--blue-2);font-weight:600;font-size:16px;white-space:nowrap}
+/* message bars sit below the page title bar when both are showing */
+body:has(.subnav.show) .ct-bar,body:has(.subnav.show) .tg-bar{margin-top:52px}
