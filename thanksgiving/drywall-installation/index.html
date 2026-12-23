@@ -28,17 +28,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@800;900&family=Exo+2:wght@600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@800;900&family=Exo+2:wght@600;700&display=swap"></noscript>
-<link rel="stylesheet" href="../css/style.css?v=mxz7o0bj">
-<link rel="stylesheet" href="../css/pages.css?v=mxz7o0bj">
-<link rel="stylesheet" href="../css/thanksgiving.css?v=mxz7o0bj">
+<link rel="stylesheet" href="../css/style.css?v=mxzgger4">
+<link rel="stylesheet" href="../css/pages.css?v=mxzgger4">
+<link rel="stylesheet" href="../css/contest.css?v=mxzgger4">
+<link rel="stylesheet" href="../css/thanksgiving.css?v=mxzgger4">
 </head>
 <body class="inner">
-<div class="tg-bar" id="tgBar" role="note">
-  <span class="tg-leaf" aria-hidden="true"></span>
-  <p><strong>Happy Thanksgiving!</strong> <span class="tg-bar-more">From the PV Pros family to yours, thank you, Hudson Valley.</span></p>
-  <a href="tel:+18453932364">Call us</a>
-  <button class="tg-x" aria-label="Close holiday message">×</button>
-</div>
 <canvas id="splash" aria-hidden="true"></canvas>
 <!--@nav-->
 <header class="nav" id="nav">
@@ -70,6 +65,11 @@
   </div>
 </header>
 <div class="nav-dim" aria-hidden="true"></div>
+<div class="ct-bar" id="ctBar" role="note" data-ct-close="2027-01-01T00:00:00-05:00" data-ct-winner="2027-01-11T00:00:00-05:00" data-ct-end="2027-01-19T00:00:00-05:00">
+  <p><strong>Ugly Bathroom Contest</strong> <span class="ct-more" data-ct-show="open">Win $5,000 off a remodel</span> <span class="ct-left" data-ct-show="open"></span><span data-ct-show="voting">Voting is on now</span><span data-ct-show="winner">Winner announcement</span></p>
+  <a href="../ugly-bathroom-contest/index.html"><span data-ct-show="open">Enter now</span><span data-ct-show="voting winner">See it</span></a>
+  <button aria-label="Close contest message">×</button>
+</div>
 <!--/@nav-->
 <main id="top">
 
@@ -152,7 +152,7 @@
       <div class="dir-col"><h4>Pool Care</h4><a href="../pool-maintenance-and-pool-accessories/index.html">Pool Maintenance & Accessories</a><a href="../pool-opening-services/index.html">Pool Opening</a><a href="../pool-closing-services/index.html">Pool Closing</a><a href="../pool-cleaning-services/index.html">Pool Cleaning</a><a href="../emergency-pool-service/index.html">Emergency Pool Service</a><a href="../pool-covers/index.html">Pool Covers</a><a href="../pool-lights/index.html">Pool Lights</a><a href="../pool-fountain/index.html">Pool Fountains</a></div>
       <div class="dir-col"><h4>Outdoor Living</h4><a href="../hardscape-services/index.html">Hardscape Services</a><a href="../patio-installation/index.html">Patios</a><a href="../retaining-wall-installation/index.html">Retaining Walls</a><a href="../walkway-installation/index.html">Walkways</a><a href="../garden-services/index.html">Garden Services</a><a href="../garden-design/index.html">Garden Design</a><a href="../garden-bed-maintenance/index.html">Garden Bed Maintenance</a><a href="../irrigation-system-installation/index.html">Irrigation Systems</a><a href="../lawn-maintenance/index.html">Lawn Maintenance</a><a href="../lawn-mowing-service/index.html">Lawn Mowing</a><a href="../lawn-fertilization/index.html">Lawn Fertilization</a></div>
       <div class="dir-col"><h4>Remodeling</h4><a href="../interior-remodeling-services/index.html">Interior Remodeling</a><a href="../kitchen-remodeling/index.html">Kitchen Remodeling</a><a href="../bathroom-remodeling/index.html">Bathroom Remodeling</a><a href="../basement-finishing/index.html">Basement Finishing</a><a href="../cabinet-installation/index.html">Cabinets</a><a href="../countertop-installation/index.html">Countertops</a><a href="../flooring-installation/index.html">Flooring</a><a href="../drywall-installation/index.html">Drywall</a><a href="../electrical-work/index.html">Electrical Work</a></div>
-      <div class="dir-col"><h4>Company</h4><a href="../about/index.html">About</a><a href="../meet-our-team/index.html">Meet Our Team</a><a href="../lil-drip/index.html">Lil Drip</a><a href="../join-our-team/index.html">Join Our Team</a><a href="../gallery/index.html">Gallery</a><a href="../financing/index.html">Financing</a><a href="../faqs/index.html">FAQs</a><a href="../reviews/index.html">Reviews</a><a href="../serving-area/index.html">Serving Area</a><a href="../contact/index.html">Contact</a></div>
+      <div class="dir-col"><h4>Company</h4><a href="../about/index.html">About</a><a href="../meet-our-team/index.html">Meet Our Team</a><a href="../lil-drip/index.html">Lil Drip</a><a href="../ugly-bathroom-contest/index.html">Ugly Bathroom Contest</a><a href="../join-our-team/index.html">Join Our Team</a><a href="../gallery/index.html">Gallery</a><a href="../financing/index.html">Financing</a><a href="../faqs/index.html">FAQs</a><a href="../reviews/index.html">Reviews</a><a href="../serving-area/index.html">Serving Area</a><a href="../contact/index.html">Contact</a></div>
     </div>
     <div class="foot-grid">
       <div><h4>Visit Us</h4><p>354 NY-82<br>Hopewell Junction, NY 12533</p><a href="https://maps.google.com/maps?q=354+NY-82%2C+Hopewell+Junction%2C+NY+12533%2C+US(PV+Pros+NY)" target="_blank" rel="noopener">Get directions ›</a></div>
@@ -164,7 +164,8 @@
   <div class="wrap foot-base"><span>© 2026 PV Pros NY. All rights reserved.</span><span>Pool + Spa + Home + Lawn</span></div>
 </footer>
 <!--/@footer-->
-<script src="../js/main.js?v=mxz7o0bj"></script>
-<script src="../js/thanksgiving.js?v=mxz7o0bj"></script>
+<script src="../js/main.js?v=mxzgger4"></script>
+<script src="../js/thanksgiving.js?v=mxzgger4"></script>
+<script src="../js/contest.js?v=mxzgger4"></script>
 </body>
 </html>
