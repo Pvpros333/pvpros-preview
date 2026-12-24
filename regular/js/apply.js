@@ -98,7 +98,7 @@
       if (!res.ok) throw new Error(res.status);
       finished();
     } catch (x) {
-      err.innerHTML = 'Sorry, we couldn’t send your application just now. Please try again, or call or text us at <a href="tel:+18453932364">(845) 393-2364</a>.';
+      err.innerHTML = 'Sorry, we couldn’t send your application just now. Please try again, or call or text us at <a href="tel:+18457233317">(845) 723-3317</a>.';
       err.hidden = false;
     } finally {
       send.disabled = false; send.textContent = 'Send application';

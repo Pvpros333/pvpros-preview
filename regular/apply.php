@@ -23,7 +23,7 @@ function finish(int $code, string $msg, bool $navigate): void {
         header('Content-Type: text/html; charset=utf-8');
         echo '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>PV Pros NY</title>'
            . '<p style="font:18px system-ui;max-width:560px;margin:15vh auto;padding:0 20px">' . htmlspecialchars($msg)
-           . '<br><br><a href="/join-our-team/">Back to the application</a> or call <a href="tel:+18453932364">(845) 393-2364</a>.</p>';
+           . '<br><br><a href="/join-our-team/">Back to the application</a> or call <a href="tel:+18457233317">(845) 723-3317</a>.</p>';
     } else {
         header('Content-Type: application/json; charset=utf-8');
         echo json_encode(['ok' => $code === 200, 'message' => $msg]);
